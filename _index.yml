@@ -35,8 +35,8 @@ product-family:
   - title: Administration de la NetApp Console
     icon: "./media/icon-admin.png"
     url: "../console-setup-admin/index.html"
-    summary: Découvrez comment commencer à utiliser la NetApp Console, notamment la
-      configuration de la gestion des accès et des agents.
+    summary: Découvrez comment commencer à utiliser la NetApp Console, notamment en
+      configurant la gestion des accès et les agents de la Console.
     tags: all, console, agents
   - title: NetApp Data Services
     icon: "./media/icon-backup.png"
@@ -65,6 +65,12 @@ product-family:
     summary: Utilisez des solutions scriptées pour automatiser le déploiement et l’intégration
       des produits et services NetApp .
     tags: all,governance
+  - title: Data Infrastructure Insights
+    icon: "./media/icon-compute.png"
+    url: https://docs.netapp.com/us-en/data-infrastructure-insights/task_cloud_insights_onboarding_1.html
+    tags: all,governance
+    summary: Surveillez, dépannez et optimisez toutes vos ressources, y compris vos
+      clouds publics et vos centres de données privés.
   - title: Conseiller numérique (Active IQ)
     icon: "./media/icon-activeiq.png"
     url: "../active-iq/index.html"

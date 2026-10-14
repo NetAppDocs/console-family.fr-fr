@@ -105,8 +105,3 @@ product-family:
     summary: Surveiller l’impact environnemental des systèmes pour atteindre les objectifs
       de durabilité.
     tags: all,health
-  - title: Tableau de bord bien conçu
-    url: https://docs.netapp.com/us-en/console-well-architected/index.html
-    summary: Maintenez des configurations de stockage fiables, sécurisées, efficaces
-      et économiques, basées sur les meilleures pratiques.
-    tags: all,health,storage
